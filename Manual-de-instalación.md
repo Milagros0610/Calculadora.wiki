@@ -1,0 +1,3 @@
+Instalar aplicación
+
+Problemas frecuentes
